@@ -1,0 +1,12 @@
+# requirements.txt
+# Developer: Encrypter15 (encrypter15@gmail.com)
+# License: MIT
+# Description: Dependency file for the KDP Submission Bot, specifying required Python libraries.
+# Version: 1.0.0
+# Recent Changes:
+# - 1.0.0 (2025-08-25): Initial requirements for Playwright and PyYAML to support KDP automation.
+# - 1.0.1 (2025-08-26): Planned - Consider adding logging libraries (e.g., python-logging) for debugging.
+# - 1.0.2 (2025-08-27): Planned - Add dependencies for optional features like multiprocessing or CI/CD tools.
+
+playwright==1.47.0  # Browser automation for KDP submission
+pyyaml==6.0.2       # Parsing config.yaml and metadata files

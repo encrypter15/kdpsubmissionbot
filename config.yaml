@@ -1,0 +1,8 @@
+credentials:
+  email: "your_email@example.com"
+  password: "yoursecurepassword"
+
+defaults:
+  royalty: "70%"
+  territories: "Worldwide"
+  price: 3.99
